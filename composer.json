@@ -1,0 +1,62 @@
+{
+    "name": "rse-sa/link-shortener",
+    "description": "Link Shortener Package For Laravel",
+    "version": "0.0.1",
+    "keywords": [
+        "laravel",
+        "links",
+        "link-shortener"
+    ],
+    "license": "MIT",
+    "support": {
+        "issues": "https://github.com/rse-sa/link-shortener/issues",
+        "source": "https://github.com/rse-sa/link-shortener"
+    },
+    "authors": [
+        {
+            "name": "Muhannad",
+            "email": "muhannad@renewablesys.com"
+        }
+    ],
+    "require": {
+        "php": "^7.4|^8.0",
+        "illuminate/filesystem": ">=8.42",
+        "illuminate/support": ">=8.42"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10",
+        "orchestra/testbench": ">=8"
+    },
+    "autoload": {
+        "psr-4": {
+            "RSE\\LinkShortener\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "RSE\\LinkShortener\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit",
+        "test-coverage": "vendor/bin/phpunit --coverage-html tests/results/coverage"
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-master": "1.x-dev"
+        },
+        "laravel": {
+            "providers": [
+                "RSE\\LinkShortener\\LinkShortenerServiceProvider"
+            ],
+            "aliases": {
+                "LinkShortener": "RSE\\LinkShortener\\Facades\\LinkShortener"
+            }
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
